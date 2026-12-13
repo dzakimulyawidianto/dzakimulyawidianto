@@ -1,6 +1,6 @@
 ### Halo, saya Dzaki Mulya Widianto 👋
 
-Siswa Teknik Elektronika Industri dengan minat pada **Embedded Systems (Arduino/ESP32)**, **PLC**, **PCB Design**, dan **Web Development**.
+Industrial Electronics Student at Mitra Industri  Vocational High School | C,C# & C++ Programming, Internet Of Things, PLC & Embedded Systems | Cloud & AI Assisted Development
 
 - 🌐 **Website Portofolio:** https://dzaki-portofolio.vercel.app/
 - 💼 **LinkedIn:** https://www.linkedin.com/in/dzakimulyawidianto
